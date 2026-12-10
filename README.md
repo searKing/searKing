@@ -60,20 +60,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 36 hrs 9 mins
+Total Time: 39 hrs 11 mins
 
-Go                   16 hrs 45 mins        ███████████▓░░░░░░░░░░░░░   46.36 %
-Markdown             9 hrs 56 mins         ███████░░░░░░░░░░░░░░░░░░   27.50 %
-Python               3 hrs 53 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.75 %
-YAML                 1 hr 5 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.02 %
-Protocol Buffer      58 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
-protobuf             42 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.97 %
-go.mod               28 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.32 %
-C++                  28 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.31 %
-Git Config           20 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.97 %
-Diff                 19 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.89 %
+Go                   16 hrs 39 mins        ██████████▓░░░░░░░░░░░░░░   42.50 %
+Markdown             9 hrs 38 mins         ██████░░░░░░░░░░░░░░░░░░░   24.62 %
+Python               4 hrs 52 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.44 %
+YAML                 3 hrs 16 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 %
+Bash                 50 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
+Protocol Buffer      45 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.94 %
+protobuf             42 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.81 %
+JSON                 35 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.50 %
+go.mod               26 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
+Git Config           21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.90 %
 ```
 
 <!--END_SECTION:waka-->
