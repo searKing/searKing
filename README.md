@@ -60,20 +60,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
-Total Time: 26 hrs 12 mins
+Total Time: 26 hrs 16 mins
 
-Markdown             7 hrs 53 mins         ███████▓░░░░░░░░░░░░░░░░░   30.10 %
-Go                   7 hrs 21 mins         ███████░░░░░░░░░░░░░░░░░░   28.09 %
-Python               4 hrs 36 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.61 %
-YAML                 3 hrs 54 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.94 %
-Bash                 1 hr 8 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 %
-Protocol Buffer      21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.37 %
+Markdown             7 hrs 53 mins         ███████▓░░░░░░░░░░░░░░░░░   30.03 %
+Go                   7 hrs 21 mins         ███████░░░░░░░░░░░░░░░░░░   28.02 %
+Python               4 hrs 36 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.56 %
+YAML                 3 hrs 55 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.94 %
+Bash                 1 hr 8 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 %
+Protocol Buffer      21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.36 %
 Git Config           20 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.32 %
-JSON                 18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.19 %
+JSON                 18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.18 %
+Docker               5 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 %
 Shell Script         4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 %
-C++                  3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
 ```
 
 <!--END_SECTION:waka-->
