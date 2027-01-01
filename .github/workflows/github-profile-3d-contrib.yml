@@ -32,7 +32,7 @@ jobs:
       # push the generated svgs to a branch without history, keeping main free of bot commits
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/github-profile-3d-contrib-output/<file>
       - name: push svgs to the github-profile-3d-contrib-output branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: github-profile-3d-contrib-output
           build_dir: profile-3d-contrib
