@@ -14,7 +14,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+      - uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0 # v0.14.0
         env: # default use ${{ secrets.SUMMARY_GITHUB_TOKEN }}, you should replace with your personal access token
           GITHUB_TOKEN: ${{ secrets.WORKFLOW_GITHUB_TOKEN }}
         with:
@@ -30,7 +30,7 @@ jobs:
       # push the generated cards to a branch without history, keeping main free of bot commits
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/github-profile-summary-cards-output/<theme>/<file>
       - name: push cards to the github-profile-summary-cards-output branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: github-profile-summary-cards-output
           build_dir: profile-summary-card-output
